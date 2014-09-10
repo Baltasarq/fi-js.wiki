@@ -1,9 +1,9 @@
 #fi.js
 
 1.Introducción
-··1. [[[¿Qué es?]]]
-··2. [[[Preparado para crear aventuras]]]
-··3. [[[El inicio]]]
+··1. [[¿Qué es?]]
+··2. [[Preparado para crear aventuras]]
+··3. [[El inicio]]
 1, Diseñando el mundo
 ··1. [[[Loc|Localidades]]] y direcciones.
 ··1. [[[Obj|Objetos]]] (comida, ropa y contenedores).
