@@ -22,7 +22,7 @@ Nótese que en el texto introductorio se puede utilizar cualquier etiqueta HTML 
 
 Para poder comenzar a jugar, será necesario crear una primera [[Loc|localidad]] y un [[Persona|personaje]] jugador. El jugador se crea de la misma forma que cualquier otro personaje, sólo es necesario avisar de que esta localidad es el principio de la aventura, y este personaje es el personaje jugador.
 
-
+```javascript
     var locPlaya = ctrl.lugares.creaLoc( "Costa de Montecristo",
                         [ "playa", "cala", "caleta" ],
                         "En la costa, el mar lame los ${guijarros, ex guijarros}. \
@@ -42,12 +42,13 @@ Para poder comenzar a jugar, será necesario crear una primera [[Loc|localidad]]
     
     ctrl.lugares.ponInicio( locPlaya );
     ctrl.personas.cambiaJugador( jugador );
-
+```
 
 *creaLoc()* crea una nueva localidad. Sus parámetros son: nombre, sinónimos, y descripción. *creaPersona()* crea un nuevo personaje, con los parámetros: nombre, sinónimos, descripción y localidad donde aparece. Aunque en el caso del personaje jugador no tendría sentido, para jugadores que todavía no se desea que aparezcan se puede indicar como localidad *ctrl.lugares.limbo*, una localidad especial donde residen objetos o personajes que todavía no han intervenido en la aventura, o que ya lo han hecho y han desaparecido.
 
 Nótese que los sinónimos son vectores en Javascript, y se delimitan mediante corchetes ([ y ]), y los elementos se separan por comas.
 
+```javascript
 # Colores
 
 
@@ -58,7 +59,7 @@ Nótese que los sinónimos son vectores en Javascript, y se delimitan mediante c
     ctrl.media.setColor( "respuesta", "lightgray" );
     ctrl.media.setColor( "enlace", "lightgray" );
     ctrl.media.setColor( "enlaceResaltado", "white" );
-
+```
 
 *setColor(*) recibe dos parámetros: aquella parte de la que se va a cambiar el color, y el color en sí. Ambos parámetros son cadenas de texto.
 
