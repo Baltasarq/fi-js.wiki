@@ -3,6 +3,7 @@ Lo primero a escribir en *aventura.js*, son la información (el nombre de la ave
 
 Es muy necesario darle valores a la distinta información que se soporta sobre la aventura. Si bien el juego funcionará igualmente, es un toque de profesionalidad importante.
 
+```javascript
     ctrl.ponTitulo( "La isla de Montecristo" );
     ctrl.ponIntro( "Despu&eacute;s de huir del castillo de <b>If</b>, \
         arribas a la <i>Isla \
@@ -12,6 +13,7 @@ Es muy necesario darle valores a la distinta información que se soporta sobre l
     ctrl.ponImg( "res/islaMontecristo.jpg" );
     ctrl.ponAutor( "baltasarq@gmail.com" );
     ctrl.ponVersion( "201310" );
+```
 
 Todas estas funciones aceptan un solo parámetro, de texto. *ponTitulo()* define el título de la aventura. *ponIntro()* el texto introdutorio, *ponImg()*, una imagen para la portada del juego, si se desea, *ponAutor()* el nombre del autor, y *ponVersion()*, un número de serie o de versión para la aventura (*yyyymm*, donde *y* es el año y *m* el mes de publicación, funcionará perfectamente).
 
