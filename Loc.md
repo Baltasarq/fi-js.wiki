@@ -1,0 +1,50 @@
+Localidades y salidas
+=====================
+Localidades
+-----------
+Una localidad es un objeto **Loc**, y para crearla se utiliza la función *ctrl.lugares.creaLoc()*. Sus parámetros son: *nombre*, *sinónimos*, y *descripción*.
+```javascript
+var locPlaya = ctrl.lugares.creaLoc( "Costa de Montecristo",
+    [ "playa", "cala", "caleta" ],
+    "En la costa, el mar lame los ${guijarros, ex guijarros}. \
+        ${Escarpados peñascos,ex peñascos} escalan las cimas con desniveles \
+        imposibles, y contin&uacute;an \
+        al ${este,este} en forma de ${cantiles, ex cantiles}. \
+        Puedes ver tambi&eacute;n el ${bote, ex bote} en el \
+        que llegaste."
+);
+
+locPlaya.pic = "res/playaGuijarros.jpg";
+```
+
+Una localidad lleva sinónimos porque forma parte de la misma. En el caso de que el jugador teclee "ex playa", en el ejemplo, se producirá la acción *mirar*, que redescribiría la localidad. Esto evita el tener que crear objetos extra que sólo sirven para redirigir la atención del jugador hacia el texto de la descripción de la localidad.
+
+El atributo *pic* (opcional) contiene el nombre de un archivo de imagen que será visualizado en el momento en el que se redescriba la localidad.
+
+También es posible que se necesiten insertar [[objetos|obj]] en una localidad, quizás que son escenario y que ya están incorporados a otra localidad. Para ello, se manipula el vector *objs* de la localidad. En concreto, se llama al método *push()* para introducir un elemento nuevo.
+
+```javascript
+var locCantiles = ctrl.lugares.creaLoc( "Cantiles",
+                    [ "cantiles", "acantilados" ],
+                    "Los cantiles de grandes ${rocas, ex rocas} \
+                     terminan en este punto con la breve \
+                     ${playa, ex playa} a la que arribaste, al \
+                     ${oeste, oeste} de aquí."
+);
+
+locCantiles.objs.push( objRocas );
+locCantiles.objs.push( objMar );
+```
+Salidas
+-------
+Las salidas de una localidad se pueden establecer en cualquier momento, por ejemplo, cuando se crea, o cuando se produce determinada acción.
+```javascript
+locCantiles.ponSalidaBi( "oeste", locPlaya );
+```
+*ponSalidaBi()* hace que la salida al oeste en **locCantiles** comunique con la playa, y que la salida al este de **locPlaya** comunique con **locCantiles** (es decir, que sea bidireccional). Si sólo se desea la comunicación en una dirección, entonces se debe usar *ponSalida()* en su lugar.
+
+Las salidas de una localidad vienen dadas por el vector *compas*, y *brevCompas*, mediante *getSalida()* y uno de estos valores es posible saber a qué localidad se accede dada una salida. Es posible modificar estos vectores, de manera que en lugar de *norte*, *sur*, *este* y *oeste*, se utilice, por poner un ejemplo, *adelante*, *atrás*, *derecha* e *izquierda*. Nótese que será necesario modificar consecuentemente *brevCompas*.
+```javascript"
+miloc.compas = [ "adelante", "atras", "derecha", "izquierda", "arriba", "abajo" ];
+miloc.brevCompas = [ "a", "s", "d", "i", "ar", "ab" ];
+```
