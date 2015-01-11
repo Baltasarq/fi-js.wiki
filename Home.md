@@ -8,9 +8,9 @@
   </ol>
 <li>Diseñando el mundo
   <ol>
-    <li>[[Loc|Localidades]] y direcciones.
-    <li>[[Obj|Objetos]] (comida, ropa y contenedores).
-    <li>[[Persona|Personajes]].
+    <li>[[Localidades|Loc]] y direcciones.
+    <li>[[Objetos|Obj]] (comida, ropa y contenedores).
+    <li>[[Personajes|Persona]].
   </ol>
 <li>Interacción
   <ol>
