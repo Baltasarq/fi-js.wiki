@@ -1,0 +1,58 @@
+Miscelánea
+==========
+Hay varias funciones del módulo **ctrl** que son interesantes desde el punto de vista del autor para la interacción con los objetos, personajes y localidades.
+
+- Módulo lugares/places. *doDesc()*/*hazDesc()*: Fuerza la redescripción de la localidad. En el siguiente ejemplo, al examinar el armario se encuentran los pantalones.
+
+```javascript
+objArmario.preExamine = function() {
+    var toret = objArmario.desc;
+
+    if ( ctrl.lugares.limbo.tiene( objPantalones ) ) {
+        objPantalones.moveTo( locHabitacion );
+        ctrl.lugares.hazDesc();
+        toret = "¡Has encontrado unos ${pantalones, coger pantalones} en el armario!";
+    }
+
+    return toret;
+}
+```
+
+- *goto()*/*irA()*: Permite llevar al jugador a otra localidad diferente de la que se encuentra, forzando una redescripción.
+
+```javascript
+objTunel.preEnter = function() {
+    ctrl.goto( locEntradaTunel );
+    return "Te has adentrado en las profundidades...";
+}
+```
+
+- *isPresent()*/*estaPresente()*: Devuelve verdadero cuando el objeto pasado por parámetro es llevado por el jugador o está en la localidad actual. No tiene en cuenta que el objeto esté dentro de un contenedor, aunque esté en la localidad actual.
+
+```javascript
+objArmario.preOpen = function() {
+    var toret = "No puedes abrirlo.";
+
+    if ( ctrl.estaPresente( objLlave ) ) {
+        toret = "¡Lo has abierto!";
+        objCuchillo.moveTo( objArmario.owner );
+    }
+
+    return toret;
+}
+```
+
+* *isObjAround()*/*estaObjPresente()*: Devuelve el objeto cuando cuando el nombre (o un sinónimo) de ese objeto pasado por parámetro es llevado por el jugador o está en la localidad actual. No tiene en cuenta que el objeto esté dentro de un contenedor, aunque esté en la localidad actual.
+
+```javascript
+objArmario.preOpen = function() {
+    var toret = "No puedes abrirlo.";
+
+    if ( ctrl.estaObjPresente( "llave" ) !== null ) {
+        toret = "¡Lo has abierto!";
+        objCuchillo.moveTo( objArmario.owner );
+    }
+
+    return toret;
+}
+```
