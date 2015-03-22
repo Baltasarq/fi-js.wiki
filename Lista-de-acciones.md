@@ -5,7 +5,7 @@ Las siguientes son todas las acciones soportadas por la librería.
 |Acción|Significado|Verbos
 |------|-----------|------
 *examine*|examinar un objeto|"x", "ex", "examina", "examinar", "examino"
-*attack}}|| golpear un personaje o un objeto|"ataca", "atacar", "ataco", "mata", "matar", "mato", "golpea", "golpear", "golpeo", "patea", "patear", "pateo", "rompe", "romper", "rompo"
+*attack*|| golpear un personaje o un objeto|"ataca", "atacar", "ataco", "mata", "matar", "mato", "golpea", "golpear", "golpeo", "patea", "patear", "pateo", "rompe", "romper", "rompo"
 *look*|describir la localidad|"m", "mira", "mirar", "miro"
 *inv*|inventario de objetos llevados|"i", "inv", "inventario"
 *go*|moverse de una localidad a otra|"ir", "ve", "vete", "voy"
@@ -40,6 +40,8 @@ Las siguientes son todas las acciones soportadas por la librería.
 *extract*|sacar algo de algún sitio|"saca", "sacar", "saco", "extrae", "extraer", "extraigo"
 *wear*|vestirse con algo|"viste", "vestir", "vestirse", "visto", "ponte", "ponerse", "ponerte", "pongo"
 *disrobe*|desvestirse de algo|"desviste", "desvestir", "desvestirse", "desvisto", "quitate", "quitarse", "quitate", "quito", "quita"
+*start*|arrancar o encender algo|"arranca", "arrancar", "arranco", "enciende", "encender", "enciendo"
+*shutdown*|apagar algo|"apaga", "apagar", "apago"
 
 Por supuesto, existen varias transformaciones (automáticas, el autor no tiene forma de prevenirlas):
 
