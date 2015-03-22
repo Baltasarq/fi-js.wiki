@@ -48,7 +48,7 @@ Para poder comenzar a jugar, será necesario crear una primera [[Loc|localidad]]
 
 Nótese que los sinónimos son vectores en Javascript, y se delimitan mediante corchetes ([ y ]), y los elementos se separan por comas.
 
-Los colores, y los estilos en general, se especifican en el archivo CSS: fijs.css.
+Los colores, y los estilos en general, se especifican en el archivo CSS: fijs.css. La explicación sobre CSS va más allá del alcance de esta documentación.
 
-- [Archivos CSS](http://www.w3.org/Style/Examples/011/firstcss.es.html)
+- [Archivos CSS](http://es.wikipedia.org/wiki/Hoja_de_estilos_en_cascada)
 - [Estándar HTML para colores](http://es.wikipedia.org/wiki/Colores_web).
