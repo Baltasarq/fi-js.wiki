@@ -25,7 +25,7 @@ Se almacenará en la estructura como:
 sentencia                           |verb |term1     |prep|term2
 ------------------------------------|-----|----------|----|-----|
 norte                               |ir   |norte     |null|null
-coge la zapatillas                  |coge |zapatillas|null|null
+coge las zapatillas                 |coge |zapatillas|null|null
 abre la puerta con las herramientas |abre |puerta    |con |herramientas
 
 En la misma estructura, aparecen cuatro campos más, que se corresponden con la traducción de la orden a una acción que conozca la librería (si no la conoce, entonces ya se ha producido previamente un "no puedes hacer eso" o similar, fuera del alcance del autor). Estos campos son *persona*, *act*, *obj1* y *obj2*. Para cuando el autor tiene el control de la acción, la traducción se ha producido ya.
