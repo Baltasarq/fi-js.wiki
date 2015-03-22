@@ -48,39 +48,7 @@ Para poder comenzar a jugar, será necesario crear una primera [[Loc|localidad]]
 
 Nótese que los sinónimos son vectores en Javascript, y se delimitan mediante corchetes ([ y ]), y los elementos se separan por comas.
 
-```javascript
-# Colores
+Los colores, y los estilos en general, se especifican en el archivo CSS: fijs.css.
 
-
-    ctrl.media.setColor( "entrada", "yellow" );
-    ctrl.media.setColor( "fondo", "black" );
-    ctrl.media.setColor( "tinta", "white" );
-    ctrl.media.setColor( "desc", "cyan" );
-    ctrl.media.setColor( "respuesta", "lightgray" );
-    ctrl.media.setColor( "enlace", "lightgray" );
-    ctrl.media.setColor( "enlaceResaltado", "white" );
-```
-
-*setColor(*) recibe dos parámetros: aquella parte de la que se va a cambiar el color, y el color en sí. Ambos parámetros son cadenas de texto.
-
-|| Id || Parte ||
-|| entrada || La caja de texto donde el usuario introduce su orden. ||
-|| fondo || El fondo de la ventana. ||
-|| tinta || El color del texto, en general, en la ventana. ||
-|| desc || El color del texto de la descripción de la localidad. ||
-|| respuesta || El color del texto de las respuestas del juego. ||
-|| enlace || El color de los enlaces (salidas, objetos...) en el juego. ||
-|| enlaceResaltado || El color de los enlaces (salidas, objetos...) en el juego. ||
-
-Igualmente, se pueden referir las partes en inglés.
-
-|| Id || Parte ||
-|| input || La caja de texto donde el usuario introduce su orden. ||
-|| back || El fondo de la ventana. ||
-|| foreground || El color del texto, en general, en la ventana. ||
-|| desc || El color del texto de la descripción de la localidad. ||
-|| answer || El color del texto de las respuestas del juego. ||
-|| link || El color de los enlaces (salidas, objetos...) en el juego. ||
-|| resaltedLink || El color de los enlaces (salidas, objetos...) en el juego. ||
-
-Los colores se especifican según se hace en el [estándar HTML para colores](http://es.wikipedia.org/wiki/Colores_web).
+- [Archivos CSS](http://www.w3.org/Style/Examples/011/firstcss.es.html)
+- [Estándar HTML para colores](http://es.wikipedia.org/wiki/Colores_web).
