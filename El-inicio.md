@@ -52,3 +52,5 @@ Los colores, y los estilos en general, se especifican en el archivo CSS: fijs.cs
 
 - [Archivos CSS](http://es.wikipedia.org/wiki/Hoja_de_estilos_en_cascada)
 - [Estándar HTML para colores](http://es.wikipedia.org/wiki/Colores_web).
+
+NOTA: En las primeras versiones se podían modificar los colores mediante llamadas a una función de ayuda llamada *setColor()*, que devolvía **true** si el color se había cambiado. Esta función ya no tiene efecto, y siempre devuelve **true**.
