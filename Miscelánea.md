@@ -17,6 +17,21 @@ objArmario.preExamine = function() {
     return toret;
 }
 ```
+- *updateDesc(desc)*/*actualizaDesc()*: Actualiza la descripción de la localidad. No borra el área de respuestas, y si se le pasa una descripción alternativa, la utiliza en lugar de emplear la propia de la localidad. Si en el ejemplo anterior, la localidad tiene un *preLook()*, no va a ser disparado con *hazDesc()* ni con *updateDesc()*. Así, se puede simular de la siguiente forma:
+
+```javascript
+objArmario.preExamine = function() {
+    var toret = objArmario.desc;
+
+    if ( ctrl.lugares.limbo.tiene( objPantalones ) ) {
+        objPantalones.moveTo( locHabitacion );
+        ctrl.lugares.updateDesc( ctrl.lugares.getCurrentLoc().preLook() );
+        toret = "¡Has encontrado unos ${pantalones, coger pantalones} en el armario!";
+    }
+
+    return toret;
+}
+```
 
 - *goto()*/*irA()*: Permite llevar al jugador a otra localidad diferente de la que se encuentra, forzando una redescripción.
 
