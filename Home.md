@@ -15,7 +15,7 @@
 <li>Interacción
   <ol>
   <li>[[Miscelánea]]
-  <li>[[Puntuación y turnos|Puntuación]]
+  <li>[[Puntuación]] y [[turnos]]
   <li>[[Acciones y reacciones]]
   <li>[[Movimientos]]
   <li>[[Creando personajes]]
