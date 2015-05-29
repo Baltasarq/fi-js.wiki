@@ -1,0 +1,6 @@
+Puntuación
+==========
+
+
+Turnos jugados
+==============
