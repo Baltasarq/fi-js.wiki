@@ -20,6 +20,7 @@
   <li>[[Movimientos]]
   <li>[[Creando personajes]]
   <li>[[Hablar con personajes]]
+  <li>[[Alarmas]]
   </ol>
 <li>Referencia
   <ol>
