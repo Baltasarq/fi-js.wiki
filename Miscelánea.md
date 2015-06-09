@@ -71,3 +71,15 @@ objArmario.preOpen = function() {
     return toret;
 }
 ```
+
+* *print(s)*: Muestra un mensaje en el área de respuestas de la pantalla.
+
+```javascript
+pnjPuma.daemon = function() {
+    if ( pnjPuma.owner == ctrl.lugares.devLocActual() ) {
+        ctrl.print( "Contemplas horrorizado como un puma te observa, encaramado a un gran árbol." );
+    }
+
+    return;
+}
+```
