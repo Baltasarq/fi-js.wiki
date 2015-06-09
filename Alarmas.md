@@ -1,7 +1,7 @@
 Alarmas
 =======
 
-fi.js tiene un sistema de alarmas sencillo que permite lanzar acciones en situaciones especiales. Además, es conveniente recordar que el método *doEachTurn()/hazCadaTurno()* de cada [[localidad|loc]] permite ejecutar acciones después de que se realice cada uno de los turnos.
+fi.js tiene un sistema de alarmas sencillo que permite lanzar acciones en situaciones especiales. Además, es conveniente recordar que el método *doEachTurn()/hazCadaTurno()* de cada [[localidad|loc]] permite ejecutar acciones después de que se realice cada uno de los turnos; y que los [[daemons|Daemons]] permiten ejecutar rutinas completas tras cada turno.
 
 ```javascript
 var locCasa = ctrl.lugares.creaLoc(
