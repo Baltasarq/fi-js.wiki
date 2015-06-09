@@ -1,7 +1,7 @@
 Daemons
 =======
 
-Los *daemons* son rutinas que se ejecutan siempre tras cada turno. Vienen a completar las capacidades más dinámicas y flexibles de la máquina, junto al método *doEachTurn/hazCadaTurno* de cada localidad, y las [[alarmas]].
+Los *daemons* son rutinas que se ejecutan siempre tras cada turno. Vienen a completar las capacidades más dinámicas y flexibles del *framework*, junto al método *doEachTurn/hazCadaTurno* de cada localidad, y las [[alarmas]].
 
 Un daemon es una rutina que se ejecuta siempre tras cada turno. Es típico pensar que cualquier personaje de la aventura tendrá un *daemon*, si bien por defecto no es así. Los *daemons* no aceptan ningún parámetro ni retornan nada, en caso de querer visualizar algo será necesario llamar a [[ctrl.print()|Miscelánea]].
 
