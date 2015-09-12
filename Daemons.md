@@ -20,7 +20,7 @@ var pnjPajaro = ctrl.personas.creaPersona(
     locBosque );
 
 pnjPajaro.ponAlcanzable( false );
-ctrl.insertaDaemon( "pajaro", pnjPajaro.daemon );
+ctrl.ponDaemon( "pajaro", pnjPajaro.daemon );
 pnjPajaro.daemon = function() {
     if ( pnjPajaro.owner == ctrl.lugares.devLocActual() ) {
         ctrl.print( "Un pájaro canta desde una alta rama." );
@@ -34,12 +34,11 @@ Dado que el método daemon se va a ejecutar constantemente tras cada turno, es n
 
 Los métodos disponibles en el [[módulo ctrl|Módulos]] son los siguientes:
 
-- *insertaDaemon(s, fn)/addDaemon(s, fn)*: Crea un nuevo daemon *fn*, con un identificador asociado *s*, o bien cambia el daemon existente con dicho identificador *s* por *fn*.
+- *ponDaemon(s, fn)/addDaemon(s, fn)*: Crea un nuevo daemon *fn*, con un identificador asociado *s*, o bien cambia el daemon existente con dicho identificador *s* por *fn*.
 
 - *borraDaemon(s)/removeDaemon(s)*: Borra el daemon con el identificador *s* asociado.
 
-- *devDaemon(s)/devDaemon(s)*: Devuelve el daemon asociado al identificador *s*. El daemon se devuelve como un objeto **ctrl.Daemon**, compuesto por los atributos *id*, el identificador del daemon, y *fn*, la rutina a ejecutar.
-
+- *devDaemon(s)/getDaemon(s)*: Devuelve el daemon asociado al identificador *s*. El daemon se devuelve como un objeto **ctrl.Daemon**, compuesto por los atributos *id*, el identificador del daemon, y *fn*, la rutina a ejecutar.
 
 
 
