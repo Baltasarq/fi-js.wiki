@@ -83,3 +83,11 @@ pnjPuma.daemon = function() {
     return;
 }
 ```
+
+* *endGame(txt, pic)/terminaJuego(txt, pic)*: Termina el juego, mostrando un texto y una imagen.
+
+```javascript
+objTesoro.preTake = function() {
+    ctrl.endGame( "¡Has conseguido el tesoro!¡Has ganado!", "res/fin.jpg" );
+}
+```
