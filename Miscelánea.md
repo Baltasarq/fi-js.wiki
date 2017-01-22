@@ -84,6 +84,19 @@ pnjPuma.daemon = function() {
 }
 ```
 
+* *clearAnswers()/eliminaRespuestas()*: Limpia el área de respuestas de la pantalla.
+
+```javascript
+pnjPuma.daemon = function() {
+    if ( pnjPuma.owner == ctrl.lugares.devLocActual() ) {
+        ctrl.clearAnswers();
+        ctrl.print( "Contemplas horrorizado como un puma te observa, encaramado a un gran árbol." );
+    }
+
+    return;
+}
+```
+
 * *endGame(txt, pic)/terminaJuego(txt, pic)*: Termina el juego, mostrando un texto y una imagen.
 
 ```javascript
