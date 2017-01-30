@@ -8,3 +8,4 @@ Finalmente, cada vez que describe una localidad (bien sea porque se ha llegado a
 - *ctrl.getTurns()/ctrl.devTurnos()*: Devuelve el número de turnos global.
 - *ctrl.personas.getPlayer().turns*: Devuelve el número de turnos consumidos por el jugador actual.
 - *ctrl.lugares.getCurrentLoc().visits*: Devuelve el número de visitas a la localidad actual.
+- *obj.examinations*: Devuelve el número de veces que un objeto *obj* se ha examinado.
