@@ -7,7 +7,7 @@ Módulos
 
     - *ctrl.lugares/places*: maneja todo lo relacionado con localidades.
 
-    - [[ctrl.achievements|ctrl-achievements]]: maneja lo relacionado con los logros y la puntuación.
+    - *[[ctrl.achievements|ctrl-achievements]]*: maneja lo relacionado con los logros y la puntuación.
 
 - *acciones/actions*: maneja todo lo relacionado con acciones.
 
