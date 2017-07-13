@@ -10,4 +10,4 @@ Módulos
 - *acciones/actions*: maneja todo lo relacionado con acciones.
 
 - *parser*: maneja todo lo relacionado con el parser.
-- [[ctrl-achievements|ctrl.achievements]]: maneja lo relacionado con los logros y la puntuación.
+- [[ctrl.achievements|ctrl-achievements]]: maneja lo relacionado con los logros y la puntuación.
