@@ -17,6 +17,7 @@ locPlaya.preExamine = function() {
 
     return toret;
 };
+```
 
 * *getTimesExamined()* / *devVecesExaminado()*
 
