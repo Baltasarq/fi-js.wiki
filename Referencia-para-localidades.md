@@ -15,6 +15,10 @@ Una localidad es una [[Entidad|referencia-para-entidades]]. Las [[localidades|lo
 
     Un método que se ejecuta tras cada turno, para esa localidad en concreto.
 
+* *preExamine/preExamina*:
+
+    Un método que se ejecuta antes de cada descripción de una localidad. El número de visitas **no** se ha actualizado, lo que quiere decir que como mínimo (en la primera visita), *this.getTimesExamined()* devolverá 0. Aunque en este método se puede hacer cualquier cosa (llamar a *ctrl.print(s)*, por ejemplo), el principal objetivo es manipular la descripción de la localidad. Si el método devuelve la cadena vacía, "", no se toma ninguna acción, pero si devuelve un texto *t* con al menos un carácter entonces la descripción de la localidad se sustituye por este texto *t*.
+
 * *postExamine/postExamina*:
 
-    Un método que se ejecuta tras cada descripción de una localidad. El número de visitas ya se ha actualizado, lo que quiere decir que como mínimo *this.getTimesExamined()* devolverá 1.
+    Un método que se ejecuta tras cada descripción de una localidad. El número de visitas ya se ha actualizado, lo que quiere decir que como mínimo (en la primera visita), *this.getTimesExamined()* devolverá 1.
