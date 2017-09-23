@@ -30,6 +30,31 @@ pnjPajaro.daemon = function() {
 
 ```
 
+La adición de la funcionalidad del *daemon* al objeto del personaje del pájaro solo se ha hecho por una cuestión de orden, desde luego se podría haber codificado así:
+
+```javascript
+var locBosque = ctrl.lugares.creaLoc(
+    "bosque",
+    [ "arboles", "arbol", "pino", "pinos" ],
+    "Varios pinos te rodean." );
+
+var pnjPajaro = ctrl.personas.creaPersona(
+    "pájaro",
+    [ "pajaro", "ave" ],
+    "Un pequeño pájaro blanco y negro.",
+    locBosque );
+
+pnjPajaro.ponAlcanzable( false );
+
+ctrl.ponDaemon( "pajaro", function() {
+    if ( pnjPajaro.owner == ctrl.lugares.devLocActual() ) {
+        ctrl.print( "Un pájaro canta desde una alta rama." );
+        pnjPajaro.di( "pío, pío, pío..." );
+    }
+});
+
+```
+
 Dado que el método daemon se va a ejecutar constantemente tras cada turno, es necesario comprobar, si se va a comunicar algo al usuario, que se esté en su misma localidad.
 
 Los métodos disponibles en el [[módulo ctrl|Módulos]] son los siguientes:
