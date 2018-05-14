@@ -2,6 +2,23 @@ Miscelánea
 ==========
 Hay varias funciones del módulo **ctrl** que son interesantes desde el punto de vista del autor para la interacción con los objetos, personajes y localidades.
 
+- Módulo lugares/places. *showPic(s1, s2)*: Muestra una imagen con path *s1* en el lugar de la imagen actual. Si se pasa la cadena vacía o null, simplemente borra la imagen actual. El parámetro *s2* es la alineación, que puede ser "left", "center" o "right". En el siguiente ejemplo, se cambia la imagen al vuelo al examinar el armario. En la siguiente redescripción de la localidad, vuelve a mostrarse la imagen de la localidad, *loc.pic*, pues esta no ha cambiado.
+
+```javascript
+objArmario.preExamine = function() {
+    var toret = objArmario.desc;
+
+    if ( ctrl.lugares.limbo.tiene( objPantalones ) ) {
+        objPantalones.moveTo( locHabitacion );
+        ctrl.lugares.hazDesc();
+        toret = "¡Has encontrado unos ${pantalones, coger pantalones} en el armario!";
+        ctrl.lugares.showPic( "res/pantalones.jpg" );
+    }
+
+    return toret;
+}
+```
+
 - Módulo lugares/places. *doDesc()*/*hazDesc()*: Fuerza la redescripción de la localidad. En el siguiente ejemplo, al examinar el armario se encuentran los pantalones.
 
 ```javascript
