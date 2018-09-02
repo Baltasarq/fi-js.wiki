@@ -1,6 +1,6 @@
 Objetos
 =======
-Los objetos que el jugador puede manipular en el juego son instancias de **Obj**. Para crearlos, se utiliza la función *ctrl.creaObj()*. Sus parámetros son: *nombre*, *sinónimos*, *descripción*, *localidad en la que se encuentra* y **Ent.Portable** o **Ent.Portable** según sea escenario o sea un objeto que se pueda transportar.
+Los objetos que el jugador puede manipular en el juego son instancias de **Obj**. Para crearlos, se utiliza la función *ctrl.creaObj()*. Sus parámetros son: *nombre*, *sinónimos*, *descripción*, *localidad en la que se encuentra* y **Ent.Scenery** o **Ent.Portable** según sea escenario o sea un objeto que se pueda transportar.
 
 ```javascript
 var objBotella = ctrl.creaObj( "botella",
