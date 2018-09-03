@@ -65,6 +65,9 @@ Como se menciona más arriba, la botella tiene que moverse a la localidad del sa
     objBotella.mueveA( locSalon );
 ```
 
+Contenedores
+------------
+
 Otra posibilidad es que la mesa sea un objeto contenedor. Para marcar Los objetos como contenedores se utiliza *setContainer()*/*ponContenedor()*, que por defecto, si no se les pasa un parámetro, se asume que este es **true**. Los métodos *esContenedor()*/*isContainer()* devuelven **true** o **false** según el objeto sea o no contenedor.
 
 Estos objetos pueden contener otros objetos, y son visibles para el jugador si están abiertos (por defecto lo están). Para saber si un contenedor está abierto, se usa el método *isOpen()*/*estaAbierto()*. Se cambia el estado de abierto a cerrado con *setOpen()*/*ponAbierto()*. Por defecto, si no se pasa un parámetro, se entiende que es **true**.
@@ -158,7 +161,10 @@ Tiene: botella.
 Cogida.
 ```
 
-Finalmente, hay objetos que son manipulables del todo por el jugador, como la botella: puede cogerla, dejarla... o parcialmente manipulables, como la mesa: se puede examinar, y coger cosas de ella, pero no llevársela. Hay objetos que tienen una restricción más: ¿son o no son alcanzables? Por supuesto, por defecto sí lo son. ¿Qué es un objeto no alcanzable? Por ejemplo, podría ser una flor en lo alto de un acantilado, el sol o la luna...
+Objetos (in)alcanzables
+-----------------------
+
+Además, hay objetos que son manipulables del todo por el jugador, como la botella: puede cogerla, dejarla... o parcialmente manipulables, como la mesa: se puede examinar, y coger cosas de ella, pero no llevársela. Hay objetos que tienen una restricción más: ¿son o no son alcanzables? Por supuesto, por defecto sí lo son. ¿Qué es un objeto no alcanzable? Por ejemplo, podría ser una flor en lo alto de un acantilado, el sol o la luna...
 
 Para manejar esta restricción extra, se utilizan *isReachable()*/*esAlcanzable()* para saber si el objeto está o no al alcance, y *setReachable()*/*ponAlcanzable()* para saber si está o no alcanzable. Por defecto, si no se le pasa ningún parámetro, se asume **true**, es decir, que el objeto es alcanzable. Es importante tener en cuenta, de nuevo, que los objetos son alcanzables por defecto.
 
