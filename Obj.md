@@ -4,14 +4,14 @@ Objetos y objetos contenedores
 Los objetos que el jugador puede manipular en el juego son instancias de **Obj**. Para crearlos, se utiliza la función *ctrl.creaObj()*. Sus parámetros son: *nombre*, *sinónimos*, *descripción*, *localidad en la que se encuentra* y **Ent.Scenery** o **Ent.Portable** según sea escenario o sea un objeto que se pueda transportar.
 
 ```javascript
-var objMesa = ctrl.creaObj( "mesa",
+const objMesa = ctrl.creaObj( "mesa",
      [],
      "Una mesa antigua.",
      locSalon,
      Ent.Scenery
 );
 
-var objBotella = ctrl.creaObj( "botella",
+const objBotella = ctrl.creaObj( "botella",
      [ "agua", "recipiente" ],
      "Una botella llena de agua.",
      ctrl.lugares.limbo,
@@ -26,7 +26,7 @@ Nótese que los sinónimos se pasan utilizando un vector de JavaScript. Como cua
 ```javascript
 objBotella.llena = false;
 objBotella.describe = function() {
-    var toret = "Una botella de vidrio. ";
+    let toret = "Una botella de vidrio. ";
 
     if ( this.llena ) {
         toret += "Est&aacute; llena de agua.";
@@ -47,7 +47,7 @@ Ahora se puede llamar al método *describe()* para obtener una descripción deta
 ```javascript
 objBotella.llena = false;
 objBotella.preExamine = function() {
-    var toret = "Una botella de vidrio. ";
+    let toret = "Una botella de vidrio. ";
 
     if ( this.llena ) {
         toret += "Est&aacute; llena de agua.";
@@ -96,7 +96,7 @@ Cogida.
 En lugar de una mesa, podría tratarse de un armario que puede abrirse y cerrarse.
 
 ```javascript
-var objArmario = ctrl.creaObj( "armario",
+const objArmario = ctrl.creaObj( "armario",
      [],
      "Un armario antiguo.",
      locSalon,
@@ -157,3 +157,47 @@ Tiene: botella.
 > coge la botella
 Cogida.
 ```
+
+Finalmente, hay objetos que son manipulables del todo por el jugador, como la botella: puede cogerla, dejarla... o parcialmente manipulables, como la mesa: se puede examinar, y coger cosas de ella, pero no llevársela. Hay objetos que tienen una restricción más: ¿son o no son alcanzables? Por supuesto, por defecto sí lo son. ¿Qué es un objeto no alcanzable? Por ejemplo, podría ser una flor en lo alto de un acantilado, el sol o la luna...
+
+Para manejar esta restricción extra, se utilizan *isReachable()*/*esAlcanzable()* para saber si el objeto está o no al alcance, y *setReachable()*/*ponAlcanzable()* para saber si está o no alcanzable. Por defecto, si no se le pasa ningún parámetro, se asume **true**, es decir, que el objeto es alcanzable. Es importante tener en cuenta, de nuevo, que los objetos son alcanzables por defecto.
+
+Supongamos que en el salón hay una lámpara.
+
+```javascript
+const objLampara = ctrl.creaObj( "lámpara",
+     [ "lampara", "arana" ],
+     "Una vieja araña.",
+     locSalon,
+     Ent.Scenery
+);
+objLampara.ponAlcanzable( false );
+```
+
+Ahora, al jugar...
+
+```javascript
+> m
+Salón
+Estás en el salón, hay una mesa flanqueada por un armario. En el techo, puedes ver una antigua lámpara.
+
+> ex lampara
+Una vieja araña.
+
+> ex mesa
+Una mesa antigua.
+
+> lame mesa
+Al final, decides no hacerlo.
+
+> lame lampara
+Demasiado lejos.
+
+> huele mesa
+No huele a nada especial.
+
+> huele lampara.
+Demasiado lejos.
+```
+
+Este comportamiento puede por supuesto cambiarse con los métodos *preExamine()*, *preTaste()* o *preSmell()*, pero el objetivo es que las respuestas por defecto tengan sentido incluso cuando se estén utilizando aquellas por defecto.
