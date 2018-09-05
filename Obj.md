@@ -1,5 +1,5 @@
-Objetos y objetos contenedores
-==============================
+Objetos, objetos contenedores y objetos para ponerse
+====================================================
 
 Los objetos que el jugador puede manipular en el juego son instancias de **Obj**. Para crearlos, se utiliza la función *ctrl.creaObj()*. Sus parámetros son: *nombre*, *sinónimos*, *descripción*, *localidad en la que se encuentra* y **Ent.Scenery** o **Ent.Portable** según sea escenario o sea un objeto que se pueda transportar.
 
@@ -207,3 +207,24 @@ Demasiado lejos.
 ```
 
 Este comportamiento puede por supuesto cambiarse con los métodos *preExamine()*, *preTaste()* o *preSmell()*, pero el objetivo es que las respuestas por defecto tengan sentido incluso cuando se estén utilizando aquellas por defecto.
+
+## Ropa
+Hay objetos que se los puede poner el jugador, como un jersey o unos pantalones. Para ello, solo es necesario marcarlo como ropa. Los métodos *setClothing()*/*ponPrenda()* marca un objeto como que se lo puede poner el jugador (si no se pasa un valor booleano, se asume **true**). Los métodos *isClothing()*/*esPrenda()* devuelven si un objeto es o no es ropa. De la misma manera, *isWorn()*/*estaPuesto()* devuelve si el jugador lleva dicho objeto puesto. Los métodos *setWorn()*/*ponPuesto()*
+
+El siguiente código está tomado de **Vampiro**, el juego obligatorio de demostración para cualquier lenguaje, que es accesible desde la [web de fi-js](http://baltasarq.github.io/fi-js/).
+
+```javascript
+const objRistraDeAjos = ctrl.creaObj(
+    "ristra de ajos",
+    [ "ristra", "ajos", "ajo" ],
+    "Es una ristra entera de ajos que expelen \
+     un olor un tanto asqueroso. \
+     Es uno de los cuatro elementos que me servir&aacute;n \
+     para derrotar al vampiro.",
+    ctrl.lugares.limbo,
+    Ent.Portable
+);
+
+objRistraDeAjos.ponPrenda();
+```
+
