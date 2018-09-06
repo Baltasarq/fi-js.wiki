@@ -226,5 +226,76 @@ const objRistraDeAjos = ctrl.creaObj(
 );
 
 objRistraDeAjos.ponPrenda();
+// ...más cosas...
+
+objAtaud.preOpen = function() {
+        var toret = "";
+
+        // La estaca
+        if ( !ctrl.estaPresente( objTrozoDeMadera ) )
+        {
+                toret += "Necesitas un estaca que clavar en el \
+                          coraz&oacute;n del vampiro.\n";
+        } else {
+                if ( !objTrozoDeMadera.afilado ) {
+                        toret += "Podr&iacute;as utilizar el madero, como \
+                                  estaca, pero no est&aacute; afilado.\n";
+                }
+        }
+
+        // El martillo
+        if ( !ctrl.estaPresente( objMartillo ) ) {
+                toret += "Falta algo con lo que golpear la estaca.\n";
+        }
+
+        // El crucifijo
+        if ( !ctrl.estaPresente( objCrucifijoPlateado ) ) {
+                toret += "Es b&aacute;sica una protecci&oacute;n religiosa.\n";
+        } else {
+                if ( !objCrucifijoPlateado.estaPuesto() ) {
+                        toret += "El crucifijo deber&iacute;a colgar de tu \
+                                  cuello.\n";
+                }
+        }
+
+        // La ristra de ajos
+        if ( !ctrl.estaPresente( objRistraDeAjos ) ) {
+                toret += "Es b&aacute;sica una protecci&oacute;n pagana.\n";
+        } else {
+                if ( !objRistraDeAjos.estaPuesto() ) {
+                        toret += "La protecci&oacute;n del ajo solamente se \
+                                  logra si cuelga de tu cuello.\n";
+                }
+        }
+
+        // Es el final?
+        if ( toret.length === 0 ) {
+            const dvFrame = ctrl.getHtmlPart( "dvFrame", "missing frame div" );
+
+            dvFrame.style.display = "none";
+            ctrl.logros.logrado( "matavampiros" );
+            msg = "\
+                    Abres el ata&uacute;d, y, protegido por \
+                    los ajos y el crucifijo, comienzas \
+                    tu tarea. La cara de horror del \
+                    vampiro cuando le clavas la estaca \
+                    solo es comparable al rostro \
+                    lleno de paz que puedes observar \
+                    unos cuantos martillazos despu&eacute;s. \
+                    La reducci&oacute;n del cuerpo a cenizas \
+                    te confirma que tu misi&oacute;n est&aacute; ya \
+                    cumplida. \
+                    <p class='clsAchieved'>Logros: "
+                + ctrl.logros.completadosComoTexto()
+                + "</p>";
+
+            ctrl.terminaJuego( msg, "res/portada_vampiro.jpg" );
+        } else {
+                toret = "Revisas que tengas todo lo necesario...<br>"
+                        + toret;
+        }
+
+        return toret;
+};
 ```
 
