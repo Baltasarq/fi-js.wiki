@@ -18,7 +18,6 @@
   <li>[[Puntuación]] y [[turnos]]
   <li>[[Acciones y reacciones]]
   <li>[[Movimientos]]
-  <li>[[Creando personajes]]
   <li>[[Hablar con personajes]]
   <li>[[Alarmas]]
   <li>[[Daemons]]
