@@ -209,7 +209,9 @@ Demasiado lejos.
 Este comportamiento puede por supuesto cambiarse con los métodos *preExamine()*, *preTaste()* o *preSmell()*, pero el objetivo es que las respuestas por defecto tengan sentido incluso cuando se estén utilizando aquellas por defecto.
 
 ## Ropa
-Hay objetos que se los puede poner el jugador, como un jersey o unos pantalones. Para ello, solo es necesario marcarlo como ropa. Los métodos *setClothing()*/*ponPrenda()* marca un objeto como que se lo puede poner el jugador (si no se pasa un valor booleano, se asume **true**). Los métodos *isClothing()*/*esPrenda()* devuelven si un objeto es o no es ropa. De la misma manera, *isWorn()*/*estaPuesto()* devuelve si el jugador lleva dicho objeto puesto. Los métodos *setWorn()*/*ponPuesto()*
+Hay objetos que se los puede poner el jugador, como un jersey o unos pantalones. Para ello, solo es necesario marcarlo como ropa. Los métodos *setClothing()*/*ponPrenda()* marca un objeto como que se lo puede poner el jugador (si no se pasa un valor booleano, se asume **true**). Los métodos *isClothing()*/*esPrenda()* devuelven si un objeto es o no es ropa. De la misma manera, *isWorn()*/*estaPuesto()* devuelve si el jugador lleva dicho objeto puesto. Los métodos *setWorn()*/*ponPuesto()* cambian la prenda a estar o no sobre el jugador.
+
+Es importante tener en cuenta que el proceso de ponerse o quitarse algo, igual que el proceso de coger o dejar algo, es automático. También de la misma forma, si quieremos intervenir en el proceso de vestir algo, debemos crear un método *preWear()* en nuestro objeto, mientras que para desvestirse, se llama a *preDisrobe()* en nuestro objeto, si existe. Estas acciones se describe en profundidad en la [[lista de acciones|Lista de acciones]].
 
 El siguiente código está tomado de **Vampiro**, el juego obligatorio de demostración para cualquier lenguaje, que es accesible desde la [web de fi-js](http://baltasarq.github.io/fi-js/).
 
