@@ -30,7 +30,6 @@
   <li>[[Referencia para entidades]]
   <li>[[Referencia para localidades]]
   <li>El [[limbo]].
-  <li>Los [[logros]].
   <li>[[Referencia para objetos]]
   <li>[[Módulos]]
 </ol>
