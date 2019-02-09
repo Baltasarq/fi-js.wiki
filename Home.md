@@ -8,6 +8,7 @@
   </ol>
 <li>Diseñando el mundo
   <ol>
+    <li>[[Mensajes|Msg]].
     <li>[[Localidades|Loc]] y direcciones.
     <li>[[Objetos|Obj]] (comida, ropa y contenedores).
     <li>[[Personajes|Persona]].
