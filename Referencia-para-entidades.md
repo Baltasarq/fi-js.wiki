@@ -23,6 +23,10 @@ locPlaya.preExamine = function() {
 
 Estos métodos devuelven las veces que la entidad ha sido examinada. Nótese que esto sirve tanto para localidades como para objetos (y personas); en el primer caso, se trata aproximadamente del número de veces que ha sido visitada (puede ser redescrita la localidad, lo cual hace que se incremente este número), y en el segundo, la cantidad de veces que el jugador ha tecleado "ex obj", o que el juego también ha provocado el examinado del objeto mediante *actions.exe( "examine", "obj" )* o similar.
 
+* *setTimesExamined(i)* / *ponVecesExaminado(i)*
+
+Estos métodos cambian las veces que la entidad ha sido examinada. Nótese que esto sirve tanto para localidades como para objetos (y personas). Esto puede ser útil en el caso de que se realicen acciones según el número de veces que haya sido examinada una entidad.
+
 * *isScenery()* / *esEscenario()*
 *setScenery( v )* / *ponEscenario(v)*
 
