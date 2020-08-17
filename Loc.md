@@ -4,7 +4,7 @@ Localidades
 -----------
 Una localidad es un objeto **Loc**, y para crearla se utiliza la función *ctrl.lugares.creaLoc()*. Sus parámetros son: *nombre*, *sinónimos*, y *descripción*.
 ```javascript
-var locPlaya = ctrl.lugares.creaLoc( "Costa de Montecristo",
+const locPlaya = ctrl.lugares.creaLoc( "Costa de Montecristo",
     [ "playa", "cala", "caleta" ],
     "En la costa, el mar lame los ${guijarros, ex guijarros}. \
         ${Escarpados peñascos,ex peñascos} escalan las cimas con desniveles \
@@ -19,12 +19,11 @@ locPlaya.pic = "res/playaGuijarros.jpg";
 
 Una localidad lleva sinónimos porque forma parte de la misma. En el caso de que el jugador teclee "ex playa", en el ejemplo, se producirá la acción *mirar*, que redescribiría la localidad. Esto evita el tener que crear objetos extra que sólo sirven para redirigir la atención del jugador hacia el texto de la descripción de la localidad.
 
-El atributo *pic* (opcional) contiene el nombre de un archivo de imagen que será visualizado en el momento en el que se redescriba la localidad.
 
 También es posible que se necesiten insertar [[objetos|obj]] en una localidad, quizás que son escenario y que ya están incorporados a otra localidad. Para ello, se manipula el vector *objs* de la localidad. En concreto, se llama al método *push()* para introducir un elemento nuevo.
 
 ```javascript
-var locCantiles = ctrl.lugares.creaLoc( "Cantiles",
+const locCantiles = ctrl.lugares.creaLoc( "Cantiles",
                     [ "cantiles", "acantilados" ],
                     "Los cantiles de grandes ${rocas, ex rocas} \
                      terminan en este punto con la breve \
@@ -35,6 +34,22 @@ var locCantiles = ctrl.lugares.creaLoc( "Cantiles",
 locCantiles.objs.push( objRocas );
 locCantiles.objs.push( objMar );
 ```
+
+Multimedia
+----------
+```javascript
+const locPlaya = ctrl.lugares.creaLoc( "Costa de Montecristo",
+    ...
+);
+locPlaya.pic = "res/playaGuijarros.jpg";
+locPlaya.audio.src = "res/olasMar.mp3";
+locPlaya.audio.loop = true;
+```
+
+El atributo *pic* (opcional), contiene el nombre de un archivo de imagen que será visualizado en el momento en el que se redescriba la localidad.
+
+El atributo *audio* (opcional), tiene tres subcampos: *src* (el archivo a reproducir), *volume* (el volumen, desde 0.0 a 1.0 (100%), que por defecto tiene el valor 0.5), y *loop* (si se debe reproducir en bucle o no, por defecto tiene el valor **true**).
+
 Salidas
 -------
 Las salidas de una localidad se pueden establecer en cualquier momento, por ejemplo, cuando se crea, o cuando se produce determinada acción.
