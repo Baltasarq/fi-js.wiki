@@ -34,7 +34,7 @@ objArmario.preExamine = function() {
     return toret;
 }
 ```
-- *updateDesc(desc)*/*actualizaDesc()*: Actualiza la descripción de la localidad. No borra el área de respuestas, y si se le pasa una descripción alternativa, la utiliza en lugar de emplear la propia de la localidad. Si en el ejemplo anterior, la localidad tiene un *preLook()*, no va a ser disparado con *hazDesc()* ni con *updateDesc()*. Así, se puede simular de la siguiente forma:
+- Módulo lugares/places. *updateDesc(desc)*/*actualizaDesc()*: Actualiza la descripción de la localidad. No borra el área de respuestas, y si se le pasa una descripción alternativa, la utiliza en lugar de emplear la propia de la localidad. Si en el ejemplo anterior, la localidad tiene un *preLook()*, no va a ser disparado con *hazDesc()* ni con *updateDesc()*. Así, se puede simular de la siguiente forma:
 
 ```javascript
 objArmario.preExamine = function() {
@@ -49,6 +49,38 @@ objArmario.preExamine = function() {
     return toret;
 }
 ```
+
+- Módulo audio. *setInfo(audioInfo)*: Permite indicar la información del audio a reproducir mediante un solo objeto simple JSON. 
+Esta es tan solo una función de conveniencia que llama a la función indicada a continuación, *set()*, con los valores desempaquetados. Es interesante si se desea reproducir el audio de una localidad, por ejemplo por si se ha interrumpido con otro sonido: *ctrl.audio.setInfo( ctrl.places.getCurrentLoc().audio )*.
+
+```javascript
+let snd = {
+    "src": "res/efecto_ambiente.mp3",
+    "volume": 0.5,
+    "loop": false
+};
+ctrl.audio.setInfo( snd );
+```
+
+- Módulo audio. *set(src [,volumen [, loop]] )*: Permite reproducir un sonido no asociado a la localidad (el sonido ambiental de la localidad se interrumpirá, en ese caso será necesario volver a iniciarlo con *ctrl.audio.setInfo( ctrl.places.getCurrentLoc().audio )*. Si no se especifican los parámetros *volumen* (volumen del audio, entre 0.0 y 1.0) o *loop* (reproducir en bucle, **true** o **false**), entonces se asumen los valores 0.5 y **false**, respectivamente. Una vez se establece un audio, este se reproduce automáticamente. Puede repetirse si se desea con *play()*, y pararlo con *stop()*. Nótese que se emplean las posibilidades de audio estándar de HTML5, por lo que se recomienda proveer los sonidos en *mp3*, el formato que aceptan todos los navegadores.
+
+```javascript
+objMurcielagos.preExamine = function() {
+    ctrl.audio.set( "src/murcielagos.mp3" );
+
+    return this.desc;
+}
+```
+
+- Módulo audio. *playing*: permite el acceso al objeto *HTML5* **Audio** creado para el navegador. Las posibilidades más comunes como *stop()* o *play()* ya se ofrecen en el módulo *ctrl.audio*, pero es posible que un usuario avanzado desee tener un control más fino de la reproducción.
+
+- Módulo audio. *play()*/*reproduce()*: Reproduce el último audio configurado con *set()*. Nótese que la llamada a *set()* ya reproduce el sonido una vez.
+
+- Módulo audio. *stop()*/*para()*: Para el último audio reproducido con *set()* o con *play()*.
+
+- Módulo audio. *pause()*/*pausa()*: Pausa el último audio reproducido con *set()* o con *play()*.
+
+- Módulo audio. *ponVolumen(f)*/*setVolumen(f)*: Cambia el volumen del audio que se configuró con *set()* en su momento. Los posibles valores estarán en el rango 0.0 a 1.0, siendo 1.0 el 100% de sonido. Si no se provee el argumento, entonces se asume 0.5.
 
 - *goto()*/*irA()*: Permite llevar al jugador a otra localidad diferente de la que se encuentra, forzando una redescripción.
 
