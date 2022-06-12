@@ -63,3 +63,24 @@ Las salidas de una localidad vienen dadas por el vector *compas*, y *brevCompas*
 miloc.compas = [ "adelante", "atras", "derecha", "izquierda", "arriba", "abajo" ];
 miloc.brevCompas = [ "a", "s", "d", "i", "ar", "ab" ];
 ```
+
+Ini
+---
+
+Puede redefinirse una función *ini()* que será ejecutada antes del comienzo del juego. Por defecto, esta función no hace nada.
+
+```javascript
+const locPlaya = ctrl.lugares.creaLoc( "Costa de Montecristo",
+    ...
+);
+
+locPlaya.ini = function() {
+    this.pic = "res/playaGuijarros.jpg";
+    this.audio.src = "res/olasMar.mp3";
+    this.audio.loop = true;
+
+    this.preSwim = function() {
+        return "Tienes pocas ganas de volver al agua...";
+    };
+};
+```
