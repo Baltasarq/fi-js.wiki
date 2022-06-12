@@ -23,7 +23,7 @@ Nótese que en el texto introductorio se puede utilizar cualquier etiqueta HTML 
 Para poder comenzar a jugar, será necesario crear una primera [[Loc|localidad]] y un [[Persona|personaje]] jugador. El jugador se crea de la misma forma que cualquier otro personaje, sólo es necesario avisar de que esta localidad es el principio de la aventura, y este personaje es el personaje jugador.
 
 ```javascript
-    var locPlaya = ctrl.lugares.creaLoc( "Costa de Montecristo",
+    const locPlaya = ctrl.lugares.creaLoc( "Costa de Montecristo",
                         [ "playa", "cala", "caleta" ],
                         "En la costa, el mar lame los ${guijarros, ex guijarros}. \
                         ${Escarpados peñascos,ex peñascos} escalan las cimas con desniveles \
@@ -33,7 +33,7 @@ Para poder comenzar a jugar, será necesario crear una primera [[Loc|localidad]]
                         que llegaste."
     );
     
-    var jugador = ctrl.personas.creaPersona( "Edmundo Dant&eacute;s",
+    const jugador = ctrl.personas.creaPersona( "Edmundo Dant&eacute;s",
                         [ "jugador" ],
                         "Hu&iacute;do del castillo de If, tienes una pinta \
                         deplorable en este momento.",
@@ -47,6 +47,32 @@ Para poder comenzar a jugar, será necesario crear una primera [[Loc|localidad]]
 *creaLoc()* crea una nueva localidad. Sus parámetros son: nombre, sinónimos, y descripción. *creaPersona()* crea un nuevo personaje, con los parámetros: nombre, sinónimos, descripción y localidad donde aparece. Aunque en el caso del personaje jugador no tendría sentido, para jugadores que todavía no se desea que aparezcan se puede indicar como localidad *ctrl.lugares.limbo*, una localidad especial donde residen objetos o personajes que todavía no han intervenido en la aventura, o que ya lo han hecho y han desaparecido.
 
 Nótese que los sinónimos son vectores en Javascript, y se delimitan mediante corchetes ([ y ]), y los elementos se separan por comas.
+
+Además, **ctrl** ofrece una función *ini()* que por defecto no hace nada, pero en la que se pueden definir instrucciones que se ejecutarán antes del comienzo del juego. Se ejecuta después de haber ejecutado las funciones *ini()* de las localidades, objetos y personas.
+
+```javascript
+    const locPlaya = ctrl.lugares.creaLoc( "Costa de Montecristo",
+                        [ "playa", "cala", "caleta" ],
+                        "En la costa, el mar lame los ${guijarros, ex guijarros}. \
+                        ${Escarpados peñascos,ex peñascos} escalan las cimas con desniveles \
+                        imposibles, y contin&uacute;an \
+                        al ${este,este} en forma de ${cantiles, ex cantiles}. \
+                        Puedes ver tambi&eacute;n el ${bote, ex bote} en el \
+                        que llegaste."
+    );
+    
+    const jugador = ctrl.personas.creaPersona( "Edmundo Dant&eacute;s",
+                        [ "jugador" ],
+                        "Hu&iacute;do del castillo de If, tienes una pinta \
+                        deplorable en este momento.",
+                        locPlaya
+    );
+    
+    ctrl.ini = function() {
+        ctrl.lugares.ponInicio( locPlaya );
+        ctrl.personas.cambiaJugador( jugador );
+    };
+```
 
 Los colores, y los estilos en general, se especifican en el archivo CSS: fijs.css. La explicación sobre CSS va más allá del alcance de esta documentación.
 
