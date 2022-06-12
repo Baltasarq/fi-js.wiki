@@ -301,3 +301,24 @@ objAtaud.preOpen = function() {
 };
 ```
 
+Ini
+---
+
+Puede redefinirse una función *ini()* que será ejecutada antes del comienzo del juego. Por defecto, esta función no hace nada.
+
+```javascript
+const objRistraDeAjos = ctrl.creaObj(
+    "ristra de ajos",
+    [ "ristra", "ajos", "ajo" ],
+    "Es una ristra entera de ajos que expelen \
+     un olor un tanto asqueroso. \
+     Es uno de los cuatro elementos que me servir&aacute;n \
+     para derrotar al vampiro.",
+    ctrl.lugares.limbo,
+    Ent.Portable
+);
+
+objRistraDeAjos.ini = function() {
+    this.ponPrenda();
+};
+```
