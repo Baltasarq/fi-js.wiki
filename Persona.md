@@ -12,3 +12,22 @@ const pnjNaufrago = ctrl.personas.creaPersona( "naufrago",
 );
 ```
 
+Ini
+---
+
+Puede redefinirse una función *ini()* que será ejecutada antes del comienzo del juego. Por defecto, esta función no hace nada.
+
+```javascript
+const pnjNaufrago = ctrl.personas.creaPersona( "naufrago",
+                    [ "hombre", "persona", "marino" ],
+                    "Tiene pinta de llevar mucho tiempo aqu&iacute;.",
+                    locCantiles
+);
+
+pnjNaufrago.ini = function() {
+    this.preTalk = function() {
+        return "Ohhhh...";
+    };
+};
+```
+
