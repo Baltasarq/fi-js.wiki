@@ -18,7 +18,7 @@ Por defecto, el proyecto viene con una aventura de prueba, <i>Vampiro</i>. Puede
 
 Para poder trabajar con el <i>framework</i> será necesario:
 * un navegador web, por ejemplo, [http://www.mozilla.org/es-ES/firefox/new/ Firefox].
-* un editor de textos. Aunque sirve cualquiera, es mejor uno especializado en edición para programadores, como por ejemplo, [http://www.geany.org/ Geany] (para cualquier plataforma, como [http://windows.microsoft.com/es-es/windows/home Windows] o [http://lubuntu.net/ Lubuntu Linux]), o [http://notepad-plus-plus.org/ Notepad++] (sólo [http://windows.microsoft.com/es-es/windows/home Windows]).
+* un editor de textos. Aunque sirve cualquiera, es mejor uno especializado en edición para programadores, como por ejemplo, [https://code.visualstudio.com/ Visual Studio Code], [http://www.geany.org/ Geany] (para cualquier plataforma, como [http://windows.microsoft.com/es-es/windows/home Windows] o [http://lubuntu.net/ Lubuntu Linux]), o [http://notepad-plus-plus.org/ Notepad++] (sólo [http://windows.microsoft.com/es-es/windows/home Windows]).
 
 Para comenzar, debes crear un archivo de texto llamado <i>aventura.js</i>, y en <i>index.html</i>, modificar en el comienzo donde se incluye <i>vampiro.js</i>, por <i>aventura.js</i>.
 
