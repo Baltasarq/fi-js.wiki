@@ -41,7 +41,7 @@ Modificaciones en los textos
 En todas las descripciones, bien sean de localidades, de objetos, o personajes, se pueden indicar caracteres de control que realizarán varias modificaciones en dichos textos.
 
 1. **Incluir posibles acciones.** `${<txt>, <orden>}` Cuando se especifica, el texto antes de la coma *txt*, aparece resaltado como enlace, y dicho enlace introduce automáticamente la orden *orden* indicada tras la coma. Por ejemplo: "Puedes ver una ${cascada, ex cascada}." El texto *cascada* aparecerá resaltado como un enlace, y cuando el usuario pulse en él, se generará automáticamente la orden "ex cascada". Nótese que se producen todos los pasos de tokenización y *parsing*, como si la orden hubiera sido tecleada por el usuario.
-2. **Indicar texto que solo se visualizará una vez.**. `^{<txt>}` Cuando se incluye, el texto entre llaves solo se incluye en la descripción para el jugador la primera vez que se describe esa entidad (localidad, personaje, objeto). En otro caso, se omite. Por ejemplo, `ctrl.creaObj( "mesa", [], "^{Esta mesa te trae funestos recuerdos. } Su superficie está pulida como un espejo.}")`.
+2. **Indicar texto que solo se visualizará una vez.**. `^{<txt>}` Cuando se incluye, el texto entre llaves solo se incluye en la descripción para el jugador la primera vez que se describe esa entidad (localidad, personaje, objeto). En otro caso, se omite. Por ejemplo, `ctrl.creaObj( "mesa", [], "^{Esta mesa te trae funestos recuerdos. } Su superficie está pulida como un espejo.")`.
 
 Multimedia
 ----------
