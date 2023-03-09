@@ -34,7 +34,7 @@ objArmario.preExamine = function() {
     return toret;
 }
 ```
-- Módulo lugares/places. *updateDesc(desc)*/*actualizaDesc()*: Actualiza la descripción de la localidad. No borra el área de respuestas, y si se le pasa una descripción alternativa, la utiliza en lugar de emplear la propia de la localidad. Si en el ejemplo anterior, la localidad tiene un *preLook()*, no va a ser disparado con *hazDesc()* ni con *updateDesc()*. Así, se puede simular de la siguiente forma:
+- Módulo lugares/places. *updateDesc(desc)*/*actualizaDesc()*: Actualiza la descripción de la localidad. No borra el área de respuestas, y si se le pasa una descripción alternativa, la utiliza en lugar de emplear la propia de la localidad (ésta no se modifica). Si en el ejemplo anterior, la localidad tiene un *preLook()*, no va a ser disparado con *hazDesc()* ni con *updateDesc()*. Así, se puede simular de la siguiente forma:
 
 ```javascript
 objArmario.preExamine = function() {
@@ -42,7 +42,7 @@ objArmario.preExamine = function() {
 
     if ( ctrl.lugares.limbo.tiene( objPantalones ) ) {
         objPantalones.moveTo( locHabitacion );
-        ctrl.lugares.updateDesc( ctrl.lugares.getCurrentLoc().preLook() );
+        ctrl.lugares.updateDesc( ctrl.lugares.getCurrentLoc(), ctrl.lugares.getCurrentLoc().preLook() );
         toret = "¡Has encontrado unos ${pantalones, coger pantalones} en el armario!";
     }
 
