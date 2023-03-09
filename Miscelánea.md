@@ -6,7 +6,7 @@ Hay varias funciones del módulo **ctrl** que son interesantes desde el punto de
 
 ```javascript
 objArmario.preExamine = function() {
-    var toret = objArmario.desc;
+    let toret = objArmario.desc;
 
     if ( ctrl.lugares.limbo.tiene( objPantalones ) ) {
         objPantalones.moveTo( locHabitacion );
@@ -23,7 +23,7 @@ objArmario.preExamine = function() {
 
 ```javascript
 objArmario.preExamine = function() {
-    var toret = objArmario.desc;
+    let toret = objArmario.desc;
 
     if ( ctrl.lugares.limbo.tiene( objPantalones ) ) {
         objPantalones.moveTo( locHabitacion );
@@ -38,11 +38,13 @@ objArmario.preExamine = function() {
 
 ```javascript
 objArmario.preExamine = function() {
-    var toret = objArmario.desc;
+    let toret = objArmario.desc;
 
     if ( ctrl.lugares.limbo.tiene( objPantalones ) ) {
+        const loc = ctrl.lugares.getCurrentLoc();
+
         objPantalones.moveTo( locHabitacion );
-        ctrl.lugares.updateDesc( ctrl.lugares.getCurrentLoc(), ctrl.lugares.getCurrentLoc().preLook() );
+        ctrl.lugares.updateDesc( loc, loc.preLook() );
         toret = "¡Has encontrado unos ${pantalones, coger pantalones} en el armario!";
     }
 
@@ -95,7 +97,7 @@ objTunel.preEnter = function() {
 
 ```javascript
 objArmario.preOpen = function() {
-    var toret = "No puedes abrirlo.";
+    let toret = "No puedes abrirlo.";
 
     if ( ctrl.estaPresente( objLlave ) ) {
         toret = "¡Lo has abierto!";
@@ -110,7 +112,7 @@ objArmario.preOpen = function() {
 
 ```javascript
 objArmario.preOpen = function() {
-    var toret = "No puedes abrirlo.";
+    let toret = "No puedes abrirlo.";
 
     if ( ctrl.estaObjPresente( "llave" ) !== null ) {
         toret = "¡Lo has abierto!";
