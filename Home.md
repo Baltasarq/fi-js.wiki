@@ -13,6 +13,13 @@
     <li>[[Objetos|Obj]] (comida, ropa y contenedores).
     <li>[[Personajes|Persona]].
   </ol>
+<li>Acciones
+  <ol>
+  <li>[[Acciones y reacciones]]
+  <li>[[Lanzando acciones programáticamente]]
+  <li>[[Creando acciones nuevas]]
+  <li>[[Lista de acciones]]
+  </ol>
 <li>Interacción
   <ol>
   <li>[[Miscelánea]]
@@ -23,13 +30,6 @@
   <li>[[Daemons]]
   <li>[[Guardar y cargar partida]]
   <li>[[Logros]]
-  </ol>
-<li>Acciones
-  <ol>
-  <li>[[Acciones y reacciones]]
-  <li>[[Lanzando acciones programáticamente]]
-  <li>[[Creando acciones nuevas]]
-  <li>[[Lista de acciones]]
   </ol>
 <li>Referencia
   <ol>
