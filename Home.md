@@ -25,9 +25,12 @@
   <li>[[Guardar y cargar partida]]
   <li>[[Logros]]
   </ol>
-<li>Referencia
+<li>Acciones
   <ol>
   <li>[[Lista de acciones]]
+  </ol>
+<li>Referencia
+  <ol>
   <li>[[Referencia para entidades]]
   <li>[[Referencia para localidades]]
   <li>El [[limbo]].
