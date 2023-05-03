@@ -22,6 +22,7 @@
   <li>[[Hablar con personajes]]
   <li>[[Alarmas]]
   <li>[[Daemons]]
+  <li>[[Guardar y cargar partida]]
   <li>[[Logros]]
   </ol>
 <li>Referencia
