@@ -3,13 +3,13 @@
 Quizás lo que se desea es buscar una acción (probablemente para modificarla), se puede hacer mediante `actions.getAction()`, como se hace a continuación.
 
 ```javascript
-const examineAction = actions.getAction( "examine" );
+const examAct = actions.getAction( "examine" );
 ```
-Probablemente, lo más probable es querer darle más sinónimos. En ese caso, lo podemos hacer con:
+Probablemente, lo que se quiere es darle más sinónimos. En ese caso, lo podemos hacer con:
 
 ```javascript
-const examineAction = actions.getAction( "examine" );
-examineAction.verbs.push( "contemplar" );
+const examAct = actions.getAction( "examine" );
+examAct.verbs.push( "contemplar" );
 ```
 
 
