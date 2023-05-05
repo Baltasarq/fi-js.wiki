@@ -23,7 +23,7 @@ locCasa.preGo = function() {
     var toret = "No puedes ir por ahí.";
 
     if( dest !== null ) {
-        if ( objPuerta.estaAbierta() ) {
+        if ( objPuerta.estaAbierto() ) {
             ctrl.goto( locExterior );
             toret = "Has abierto la puerta hacia la libertad.";
         } else {
@@ -52,10 +52,10 @@ objPuerta.preOpen = function() {
     var jugador = ctrl.personas.devJugador();
     var toret = "Necesitas algo para abrirla.";
 
-    if ( !objPuerta.estaAbierta() ) {
+    if ( !objPuerta.estaAbierto() ) {
         if( jugador.tiene( objLlave ) ) {
             toret = "Has abierto la puerta.";
-            objPuerta.ponAbierta();
+            objPuerta.ponAbierto();
         }
     } else {
         toret = "Ya estaba abierta.";
