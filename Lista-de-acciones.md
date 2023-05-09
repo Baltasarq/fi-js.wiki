@@ -14,7 +14,7 @@ Las siguientes son todas las acciones soportadas por la librería.
 *exit*|salir de un objeto|"sal", "salir", "salgo"
 *push*|empujar un objeto|"empuja", "empujar", "empujo", "mueve", "mover", "muevo"
 *pull*|tirar de un objeto|"tira", "tirar", "tiro", "arrastra", "arrastrar", "arrastro"
-*drop*|dejar un objeto|"deja", "dejar", "dejo", "tira", "tirar", "tiro", "suelta", "soltar", "suelto"
+*drop*|dejar un objeto|"deja", "dejar", "dejo", "tira", "tirar", "tiro", "suelta", "soltar", "suelto", "lanzar", "lanza", "lanzo"
 *take*|coger un objeto|"coge", "coger", "cojo", "toma", "tomar", "tomo"
 *open*|abrir un objeto|"abre", "abrir", "abro"
 *close*|cerrar un objeto|"cierra", "cerrar", "cierro"
