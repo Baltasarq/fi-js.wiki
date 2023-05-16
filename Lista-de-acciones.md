@@ -16,7 +16,7 @@ Las siguientes son todas las acciones soportadas por la librería. Esta lista se
 *extract*|sacar algo de algún sitio|"saca", "sacar", "saco", "extrae", "extraer", "extraigo"
 *give*|dar algo|"da", "dale", "dar", "darle", "doy", "entrega", "entregale", "entregar", "entregarle", "entrego"||
 *go*|moverse de una localidad a otra|"ir", "ve", "vete", "voy"
-*have*|comer o beber algo|"come", "comete", "comer", "comerse", "como"||
+*have*|comer o beber algo|"come", "comete", "comer", "comerse", "como", "bebe", "bebete", "beber", "beberse", "bebo"||
 *help*|ayuda|"ayuda", "help", "pistas", "pista"
 *insert*|introducir algo en algo más|"mete", "meter", "meto", "inserta", "insertar", "inserto", "introduce", "introducir", "introduzco"||
 *inv*|inventario de objetos llevados|"i", "inv", "inventario"
