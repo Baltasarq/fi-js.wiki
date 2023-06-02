@@ -5,7 +5,7 @@
 Así, **fi.js** se trata de una aplicación web que consta de varios archivos:
 
 - Las acciones estándar: `verbs.js`
-- El framework en sí; `fi.js`
+- El framework en sí: `fi.js`
 - La página HTML en la que se ejecuta la aventura: `index.html`
 - El archivo de maquetación para la página HTML: `fijs.css`
 - El código fuente del juego, que crea el autor de la aventura: `aventura.js`
