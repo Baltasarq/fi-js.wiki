@@ -22,3 +22,34 @@ Una localidad es una [[Entidad|referencia-para-entidades]]. Las [[localidades|lo
 * *postExamine/postExamina*:
 
     Un método que se ejecuta tras cada descripción de una localidad. El número de visitas ya se ha actualizado, lo que quiere decir que como mínimo (en la primera visita), *this.getTimesExamined()* devolverá 1.
+
+* *isLocListingObjectsInside*:
+
+    Este método permite conocer si una localidad determinada está listando los objetos en su interior. El valor por defecto es **true**.
+
+* *setLocListsObjectsInside*:
+
+   Este método permite decidir si una localidad va a listar los objetos en su interior o no. Si no se aporta nada como parámetro, o este es true, entonces listará los objetos en su interior, con **false** no lo hará.
+
+
+## LocTraits
+
+Este objeto se encarga de los comportamientos por defecto de las localidades. De cara al usuario, los siguientes métodos son interesantes:
+
+* *isLocListingObjectsInside*:
+
+    Este método permite conocer si una localidad determinada está en las descripciones listando los objetos en su interior. El valor por defecto es **true**.
+
+    ```javascript
+    if ( LocTraits.isLocListingObjectsInside() ) {
+        LocTraits.setLocListsObjectsInside( false );    // Ninguna localidad listará sus objetos.
+    }
+    ```
+
+* *setLocListsObjectsInside*:
+
+    Este método permite decidir si una localidad va a listar en las descripciones los objetos en su interior o no. Si no se aporta nada como parámetro, o este es true, entonces listará los objetos en su interior, con **false** no lo hará.
+
+    ```javascript
+    LocTraits.setLocListsObjectsInside( false );    // Ninguna localidad listará sus objetos.
+    ```
