@@ -22,7 +22,6 @@
   </ol>
 <li>Interacción
   <ol>
-  <li>[[Miscelánea]]
   <li>[[Puntuación]] y [[turnos]]
   <li>[[Movimientos]]
   <li>[[Hablar con personajes]]
@@ -30,6 +29,7 @@
   <li>[[Daemons]]
   <li>[[Guardar y cargar partida]]
   <li>[[Logros]]
+  <li>[[Miscelánea]]
   </ol>
 <li>Referencia
   <ol>
