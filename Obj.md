@@ -322,3 +322,21 @@ objRistraDeAjos.ini = function() {
     this.ponPrenda();
 };
 ```
+
+La función `ini()` también puede darse como último parámetro durante la creación.
+
+```javascript
+const objRistraDeAjos = ctrl.creaObj(
+    "ristra de ajos",
+    [ "ristra", "ajos", "ajo" ],
+    "Es una ristra entera de ajos que expelen \
+     un olor un tanto asqueroso. \
+     Es uno de los cuatro elementos que me servir&aacute;n \
+     para derrotar al vampiro.",
+    ctrl.lugares.limbo,
+    Ent.Portable,
+    function() {
+        this.ponPrenda();
+    }
+);
+```
