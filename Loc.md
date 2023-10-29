@@ -79,7 +79,9 @@ Puede redefinirse una función *ini()* que será ejecutada antes del comienzo de
 
 ```javascript
 const locPlaya = ctrl.lugares.creaLoc( "Costa de Montecristo",
-    ...
+    "playa",
+    [ "costa" ],
+    "La playa se extiende allende alcanza la vista.",
 );
 
 locPlaya.ini = function() {
@@ -91,4 +93,23 @@ locPlaya.ini = function() {
         return "Tienes pocas ganas de volver al agua...";
     };
 };
+```
+
+Esta función también puede pasarse como último parámetro al crear la localidad.
+
+```javascript
+const locPlaya = ctrl.lugares.creaLoc( "Costa de Montecristo",
+    "playa",
+    [ "costa" ],
+    "La playa se extiende allende alcanza la vista.",
+    function() {
+        this.pic = "res/playaGuijarros.jpg";
+        this.audio.src = "res/olasMar.mp3";
+        this.audio.loop = true;
+
+        this.preSwim = function() {
+            return "Tienes pocas ganas de volver al agua...";
+        };
+    }
+);
 ```
