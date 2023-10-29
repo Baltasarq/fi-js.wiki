@@ -77,3 +77,33 @@ if ( mochila.has( objLlave ) ) {
     ctrl.print( "Sí, llevas la llave en la mochila" );
 }
 ```
+
+* *isListingObjectsInside()*:
+
+    Este método permite conocer si una localidad u objeto determinado está listando los objetos en su interior. El valor por defecto es **true**.
+
+* *setListsObjectsInside(v)*:
+
+   Este método permite decidir si una localidad u objeto va a listar los objetos en su interior o no. Si no se aporta nada como parámetro, o este es **true**, entonces listará los objetos en su interior, con **false** no lo hará.
+
+## Comportamiento global
+
+**EntTraits** se encarga de los comportamientos por defecto de todas las entidades. De cara al usuario, los siguientes métodos son interesantes:
+
+* *isListingObjectsInside*:
+
+    Este método permite conocer si una localidad u objeto determinado está en las descripciones listando los objetos en su interior. El valor por defecto es **true**.
+
+    ```javascript
+    if ( EntTraits.isListingObjectsInside() ) {
+        EntTraits.setListsObjectsInside( false );    // Ninguna entidad listará sus objetos.
+    }
+    ```
+
+* *setLocListsObjectsInside*:
+
+    Este método permite decidir si una localidad u objeto va a listar en las descripciones los objetos en su interior o no. Si no se aporta nada como parámetro, o este es **true**, entonces listará los objetos en su interior, con **false** no lo hará.
+
+    ```javascript
+    EntTraits.setListsObjectsInside( false );       // Ninguna entidad listará sus objetos.
+    ```
