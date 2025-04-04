@@ -22,4 +22,4 @@ Para poder trabajar con el <i>framework</i> será necesario:
 
 Para comenzar, debes crear un archivo de texto llamado <i>aventura.js</i>, y en <i>index.html</i>, modificar en el comienzo donde se incluye <i>vampiro.js</i>, por <i>aventura.js</i>.
 
-Ahora abre <i>aventura.js</i>, en el editor que hayas instalado, y... ¡[[El inicio|a comenzar]]!
+Ahora abre <i>aventura.js</i>, en el editor que hayas instalado, y... ¡[[a comenzar|El inicio]]!
