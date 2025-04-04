@@ -22,3 +22,7 @@ Una localidad es una [[Entidad|referencia-para-entidades]]. Las [[localidades|lo
 * *postExamine/postExamina*:
 
     Un método que se ejecuta tras cada descripción de una localidad. El número de visitas ya se ha actualizado, lo que quiere decir que como mínimo (en la primera visita), *this.getTimesExamined()* devolverá 1.
+
+* *creaEscenery/creaEscenario*:
+
+    Este método crea un objeto de escenario en esta localidad. Los parámetros son el nombre del objeto, una lista con palabras sinónimas, y la descripción.
