@@ -12,7 +12,7 @@ La segunda forma es modificar el archivo HTML para que referencie el framework a
 <script type="text/javascript" src="https://baltasarq.github.io/fi-js/lib/verbs.js"></script>
 ```
 
-La ventaja de la primera es que no depende en exceso de una conexión a Internet (especialmente si estamos convirtiendo la aventura a una app móvil, ahí el acceso a Internet será nulo). La ventaja de la segunda es que cualquier mejora en el <i>framework<(i> automáticamente será aplicada a tu aventura. Nunca habrá cambios que provoquen errores en tu obra. 
+La ventaja de la primera es que no depende en exceso de una conexión a Internet. La ventaja de la segunda es que cualquier mejora en el *framework* automáticamente será aplicada a tu aventura. Nunca habrá cambios que provoquen incompatibilidades en tu obra (todos los cambios serán siempre **aditivos**). 
 
 Por defecto, el proyecto viene con una aventura de prueba, <i>Vampiro</i>. Puedes borrar <i>vampiro.js</i>, o guardarlo como referencia, como desees.
 
