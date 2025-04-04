@@ -47,11 +47,26 @@ Multimedia
 ----------
 ```javascript
 const locPlaya = ctrl.lugares.creaLoc( "Costa de Montecristo",
-    ...
+    [ "playa", "costa" ],
+    "Una extensa playa de gravilla."
 );
 locPlaya.pic = "res/playaGuijarros.jpg";
 locPlaya.audio.src = "res/olasMar.mp3";
 locPlaya.audio.loop = true;
+```
+
+O también (ver `ini()` más adelante):
+
+```javascript
+const locPlaya = ctrl.lugares.creaLoc( "Costa de Montecristo",
+    [ "playa", "costa" ],
+    "Una extensa playa de gravilla.",
+    function() {
+        this.pic = "res/playaGuijarros.jpg";
+        this.audio.src = "res/olasMar.mp3";
+        this.audio.loop = true;
+    }
+);
 ```
 
 El atributo *pic* (opcional), contiene el nombre de un archivo de imagen que será visualizado en el momento en el que se redescriba la localidad.
@@ -70,6 +85,24 @@ Las salidas de una localidad vienen dadas por el vector *compas*, y *brevCompas*
 ```javascript"
 miloc.compas = [ "adelante", "atras", "derecha", "izquierda", "arriba", "abajo" ];
 miloc.brevCompas = [ "a", "s", "d", "i", "ar", "ab" ];
+```
+
+Objetos de escenario
+--------------------
+
+Aunque los objetos de escenario se pueden crear mediante la llamada a `ctrl.creaObj()` (ver [[Obj]]), esto en realidad es un atajo para crear objetos de escenario para esta localidad en concreto.
+
+```javascript
+const locPlaya = ctrl.lugares.creaLoc( "Costa de Montecristo",
+    [ "playa", "costa" ],
+    "Una extensa playa de gravilla.",
+    function() {
+        this.pic = "res/playaGuijarros.jpg";
+        this.audio.src = "res/olasMar.mp3";
+        this.audio.loop = true;
+        this.creaEscenario( "guijarros", [ "piedrecitas" ], "Innumerables." );
+    }
+);
 ```
 
 Ini
